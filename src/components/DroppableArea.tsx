@@ -9,5 +9,9 @@ export const DroppableArea = ({ id, children }: DroppableAreaProps) => {
 		id,
 	});
 
-	return <ul ref={ref}>{children}</ul>;
+	return (
+		<ul ref={ref} className='p-2 min-h-75'>
+			{children}
+		</ul>
+	);
 };

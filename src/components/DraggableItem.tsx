@@ -2,7 +2,7 @@ import { useDraggable } from '@dnd-kit/react';
 
 interface DraggableItemProps {
 	task: Todo;
-	id: string;
+	id: number;
 }
 
 export const DraggableItem = ({ task, id }: DraggableItemProps) => {

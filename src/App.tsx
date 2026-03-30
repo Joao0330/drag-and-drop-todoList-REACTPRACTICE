@@ -26,7 +26,7 @@ function App() {
 					</button>
 				</form>
 
-				<ToDoList tasks={todos} />
+				<ToDoList tasks={todos} setTodos={setTodos} />
 			</section>
 		</div>
 	);
